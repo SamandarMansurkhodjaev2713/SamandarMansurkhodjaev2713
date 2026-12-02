@@ -1,13 +1,15 @@
-<img src="assets/banner.jpg" alt="Samandar Mansurkhodjaev — product engineer" width="100%">
+<img src="assets/banner.jpg?v=3" alt="Samandar Mansurkhodjaev — product engineer" width="100%">
 
 <p align="center">
   <a href="https://github.com/SamandarMansurkhodjaev2713/private-projects-showcase"><img src="https://img.shields.io/badge/%D0%92%D1%81%D0%B5%20%D0%BF%D1%80%D0%BE%D0%B5%D0%BA%D1%82%D1%8B-0e0f11?style=for-the-badge&logo=github&logoColor=white" alt=""></a>
-  <a href="https://samandarmansurkhodjaev2713.github.io/CV-Samandar/"><img src="https://img.shields.io/badge/%D0%9F%D0%BE%D1%80%D1%82%D1%84%D0%BE%D0%BB%D0%B8%D0%BE-ff7a59?style=for-the-badge" alt=""></a>
+  <a href="https://github.com/SamandarMansurkhodjaev2713/qa-engineering-portfolio"><img src="https://img.shields.io/badge/QA-%D0%BF%D0%BE%D1%80%D1%82%D1%84%D0%BE%D0%BB%D0%B8%D0%BE-ff7a59?style=for-the-badge" alt=""></a>
   <a href="https://t.me/KillAllOfThem13"><img src="https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" alt=""></a>
   <a href="README.en.md"><img src="https://img.shields.io/badge/English-3d4450?style=for-the-badge" alt=""></a>
 </p>
 
 Я Самандар — продуктовый инженер из Ташкента. Беру задачу целиком: разбираюсь в проблеме, проектирую, пишу код, тестирую и довожу до релиза.
+
+<b>Сейчас в работе:</b> Button ERP для агентства, камера SuperLoFi для iOS и Android, 3D-платформа DentForma.
 
 ## Избранные работы
 
@@ -16,7 +18,7 @@
 <td width="50%" valign="top">
 <a href="https://github.com/SamandarMansurkhodjaev2713/private-projects-showcase/blob/main/cards/dentforma.md"><img src="https://raw.githubusercontent.com/SamandarMansurkhodjaev2713/private-projects-showcase/main/assets/covers/smilemax.jpg?v=2" alt="" width="100%"></a>
 <p>Согласование формы зубов в 3D прямо в браузере: лаборатория, врач и пациент работают с одной моделью.</p>
-<small><b>Приватный · beta</b></small>
+<small><b>Приватный · бета</b></small>
 </td>
 <td width="50%" valign="top">
 <a href="https://github.com/SamandarMansurkhodjaev2713/private-projects-showcase/blob/main/cards/button-erp.md"><img src="https://raw.githubusercontent.com/SamandarMansurkhodjaev2713/private-projects-showcase/main/assets/covers/button-erp.jpg?v=2" alt="" width="100%"></a>

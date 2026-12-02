@@ -1,13 +1,15 @@
-<img src="assets/banner.jpg" alt="Samandar Mansurkhodjaev — product engineer" width="100%">
+<img src="assets/banner.jpg?v=3" alt="Samandar Mansurkhodjaev — product engineer" width="100%">
 
 <p align="center">
   <a href="https://github.com/SamandarMansurkhodjaev2713/private-projects-showcase"><img src="https://img.shields.io/badge/All%20projects-0e0f11?style=for-the-badge&logo=github&logoColor=white" alt=""></a>
-  <a href="https://samandarmansurkhodjaev2713.github.io/CV-Samandar/"><img src="https://img.shields.io/badge/Portfolio-ff7a59?style=for-the-badge" alt=""></a>
+  <a href="https://github.com/SamandarMansurkhodjaev2713/qa-engineering-portfolio"><img src="https://img.shields.io/badge/QA-portfolio-ff7a59?style=for-the-badge" alt=""></a>
   <a href="https://t.me/KillAllOfThem13"><img src="https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" alt=""></a>
   <a href="README.md"><img src="https://img.shields.io/badge/%D0%A0%D1%83%D1%81%D1%81%D0%BA%D0%B8%D0%B9-3d4450?style=for-the-badge" alt=""></a>
 </p>
 
 I’m Samandar, a product engineer from Tashkent. I own the whole path: understanding the problem, designing, coding, testing and shipping.
+
+<b>Now building:</b> Button ERP for a marketing agency, the SuperLoFi camera for iOS and Android, and the DentForma 3D platform.
 
 ## Featured work
 

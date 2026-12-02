@@ -14,36 +14,36 @@ I’m Samandar, a product engineer from Tashkent. I own the whole path: understa
 <table>
 <tr>
 <td width="50%" valign="top">
-<a href="https://github.com/SamandarMansurkhodjaev2713/private-projects-showcase/blob/main/cards/dentforma.md"><img src="https://raw.githubusercontent.com/SamandarMansurkhodjaev2713/private-projects-showcase/main/assets/covers/smilemax.jpg" alt="" width="100%"></a>
+<a href="https://github.com/SamandarMansurkhodjaev2713/private-projects-showcase/blob/main/cards/dentforma.md"><img src="https://raw.githubusercontent.com/SamandarMansurkhodjaev2713/private-projects-showcase/main/assets/covers/smilemax.jpg?v=2" alt="" width="100%"></a>
 <p>Browser-based 3D tooth-shape review: the lab, the doctor and the patient work on one model.</p>
 <small><b>Private · beta</b></small>
 </td>
 <td width="50%" valign="top">
-<a href="https://github.com/SamandarMansurkhodjaev2713/private-projects-showcase/blob/main/cards/button-erp.md"><img src="https://raw.githubusercontent.com/SamandarMansurkhodjaev2713/private-projects-showcase/main/assets/covers/button-erp.jpg" alt="" width="100%"></a>
+<a href="https://github.com/SamandarMansurkhodjaev2713/private-projects-showcase/blob/main/cards/button-erp.md"><img src="https://raw.githubusercontent.com/SamandarMansurkhodjaev2713/private-projects-showcase/main/assets/covers/button-erp.jpg?v=2" alt="" width="100%"></a>
 <p>Button agency’s internal system: tasks, content, CRM, people and finance, used by the team every day.</p>
 <small><b>Private · in use</b></small>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="https://softlylove.uz"><img src="https://raw.githubusercontent.com/SamandarMansurkhodjaev2713/private-projects-showcase/main/assets/covers/softly.jpg" alt="" width="100%"></a>
+<a href="https://softlylove.uz"><img src="https://raw.githubusercontent.com/SamandarMansurkhodjaev2713/private-projects-showcase/main/assets/covers/softly.jpg?v=2" alt="" width="100%"></a>
 <p>An app for couples: shared rituals, conversations and a private space for two.</p>
 <small><b>Live · softlylove.uz</b></small>
 </td>
 <td width="50%" valign="top">
-<a href="https://github.com/SamandarMansurkhodjaev2713/tayvero"><img src="https://raw.githubusercontent.com/SamandarMansurkhodjaev2713/private-projects-showcase/main/assets/covers/tayvero.jpg" alt="" width="100%"></a>
+<a href="https://github.com/SamandarMansurkhodjaev2713/tayvero"><img src="https://raw.githubusercontent.com/SamandarMansurkhodjaev2713/private-projects-showcase/main/assets/covers/tayvero.jpg?v=2" alt="" width="100%"></a>
 <p>Open-source CRM: contacts, deals and AI workflows you can hold accountable.</p>
 <small><b>Open source</b></small>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="https://github.com/SamandarMansurkhodjaev2713/private-projects-showcase/blob/main/cards/baburism.md"><img src="https://raw.githubusercontent.com/SamandarMansurkhodjaev2713/private-projects-showcase/main/assets/covers/baburism.jpg" alt="" width="100%"></a>
+<a href="https://github.com/SamandarMansurkhodjaev2713/private-projects-showcase/blob/main/cards/baburism.md"><img src="https://raw.githubusercontent.com/SamandarMansurkhodjaev2713/private-projects-showcase/main/assets/covers/baburism.jpg?v=2" alt="" width="100%"></a>
 <p>An artist’s website and CMS: zoom into paintings stroke by stroke, catalogue in three languages.</p>
 <small><b>Live</b></small>
 </td>
 <td width="50%" valign="top">
-<a href="https://github.com/SamandarMansurkhodjaev2713/private-projects-showcase/blob/main/cards/superlofi-cam.md"><img src="https://raw.githubusercontent.com/SamandarMansurkhodjaev2713/private-projects-showcase/main/assets/covers/superlofi.jpg" alt="" width="100%"></a>
+<a href="https://github.com/SamandarMansurkhodjaev2713/private-projects-showcase/blob/main/cards/superlofi-cam.md"><img src="https://raw.githubusercontent.com/SamandarMansurkhodjaev2713/private-projects-showcase/main/assets/covers/superlofi.jpg?v=2" alt="" width="100%"></a>
 <p>A native iOS and Android camera: 220 virtual cameras, Pro mode and an editor.</p>
 <small><b>In development</b></small>
 </td>

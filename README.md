@@ -14,36 +14,36 @@
 <table>
 <tr>
 <td width="50%" valign="top">
-<a href="https://github.com/SamandarMansurkhodjaev2713/private-projects-showcase/blob/main/cards/dentforma.md"><img src="https://raw.githubusercontent.com/SamandarMansurkhodjaev2713/private-projects-showcase/main/assets/covers/smilemax.jpg" alt="" width="100%"></a>
+<a href="https://github.com/SamandarMansurkhodjaev2713/private-projects-showcase/blob/main/cards/dentforma.md"><img src="https://raw.githubusercontent.com/SamandarMansurkhodjaev2713/private-projects-showcase/main/assets/covers/smilemax.jpg?v=2" alt="" width="100%"></a>
 <p>Согласование формы зубов в 3D прямо в браузере: лаборатория, врач и пациент работают с одной моделью.</p>
 <small><b>Приватный · beta</b></small>
 </td>
 <td width="50%" valign="top">
-<a href="https://github.com/SamandarMansurkhodjaev2713/private-projects-showcase/blob/main/cards/button-erp.md"><img src="https://raw.githubusercontent.com/SamandarMansurkhodjaev2713/private-projects-showcase/main/assets/covers/button-erp.jpg" alt="" width="100%"></a>
+<a href="https://github.com/SamandarMansurkhodjaev2713/private-projects-showcase/blob/main/cards/button-erp.md"><img src="https://raw.githubusercontent.com/SamandarMansurkhodjaev2713/private-projects-showcase/main/assets/covers/button-erp.jpg?v=2" alt="" width="100%"></a>
 <p>Внутренняя система агентства Button: задачи, контент, CRM, команда и финансы. Команда работает в ней каждый день.</p>
 <small><b>Приватный · в работе</b></small>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="https://softlylove.uz"><img src="https://raw.githubusercontent.com/SamandarMansurkhodjaev2713/private-projects-showcase/main/assets/covers/softly.jpg" alt="" width="100%"></a>
+<a href="https://softlylove.uz"><img src="https://raw.githubusercontent.com/SamandarMansurkhodjaev2713/private-projects-showcase/main/assets/covers/softly.jpg?v=2" alt="" width="100%"></a>
 <p>Приложение для пар: совместные ритуалы, разговоры и приватное пространство на двоих.</p>
 <small><b>Live · softlylove.uz</b></small>
 </td>
 <td width="50%" valign="top">
-<a href="https://github.com/SamandarMansurkhodjaev2713/tayvero"><img src="https://raw.githubusercontent.com/SamandarMansurkhodjaev2713/private-projects-showcase/main/assets/covers/tayvero.jpg" alt="" width="100%"></a>
+<a href="https://github.com/SamandarMansurkhodjaev2713/tayvero"><img src="https://raw.githubusercontent.com/SamandarMansurkhodjaev2713/private-projects-showcase/main/assets/covers/tayvero.jpg?v=2" alt="" width="100%"></a>
 <p>Открытая CRM: контакты, сделки и AI-процессы, за действия которых можно отвечать.</p>
 <small><b>Open source</b></small>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="https://github.com/SamandarMansurkhodjaev2713/private-projects-showcase/blob/main/cards/baburism.md"><img src="https://raw.githubusercontent.com/SamandarMansurkhodjaev2713/private-projects-showcase/main/assets/covers/baburism.jpg" alt="" width="100%"></a>
+<a href="https://github.com/SamandarMansurkhodjaev2713/private-projects-showcase/blob/main/cards/baburism.md"><img src="https://raw.githubusercontent.com/SamandarMansurkhodjaev2713/private-projects-showcase/main/assets/covers/baburism.jpg?v=2" alt="" width="100%"></a>
 <p>Сайт и CMS пространства художника: картины можно рассмотреть до мазка, каталог на трёх языках.</p>
 <small><b>Live</b></small>
 </td>
 <td width="50%" valign="top">
-<a href="https://github.com/SamandarMansurkhodjaev2713/private-projects-showcase/blob/main/cards/superlofi-cam.md"><img src="https://raw.githubusercontent.com/SamandarMansurkhodjaev2713/private-projects-showcase/main/assets/covers/superlofi.jpg" alt="" width="100%"></a>
+<a href="https://github.com/SamandarMansurkhodjaev2713/private-projects-showcase/blob/main/cards/superlofi-cam.md"><img src="https://raw.githubusercontent.com/SamandarMansurkhodjaev2713/private-projects-showcase/main/assets/covers/superlofi.jpg?v=2" alt="" width="100%"></a>
 <p>Нативная камера для iOS и Android: 220 виртуальных камер, Pro-режим и редактор.</p>
 <small><b>В разработке</b></small>
 </td>
